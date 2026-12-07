@@ -161,14 +161,6 @@ Ces expériences me permettent de développer mes compétences en gestion de pro
 
 Les informations et le code des projets internes ne sont présentés que lorsqu'ils peuvent être publiés et partagés.
 
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Clement46100&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Clement46100&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-</p>
 
 ---
 
