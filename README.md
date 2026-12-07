@@ -1,22 +1,21 @@
-
-<!-- ============================= -->
-<!--          BANNER               -->
+ <!-- ============================= -->
+<!--           BANNER              -->
 <!-- ============================= -->
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Clément - Developer banner">
+  <img src="assets/banner.jpeg" width="100%" alt="Clément - Developer banner">
 </p>
 
 <h1 align="center">👋 Hello, moi c'est Clément !</h1>
 
 <h3 align="center">
-  💻 Développeur Web & Mobile | Software Development
+  💻 Développeur Web & Mobile | Web & Mobile Developer
 </h3>
 
 <p align="center">
-  Étudiant en MSc Développement Web et Mobile
+  Étudiant en MSc Développement Web et Mobile à l'ESTIAM Tarbes
   <br>
-  Passionné par l'informatique, la programmation et les nouvelles technologies.
+  Passionné par le développement logiciel et les nouvelles technologies.
 </p>
 
 <p align="center">
@@ -35,9 +34,9 @@
 
 ## 🇫🇷 À propos de moi
 
-Je suis étudiant en deuxième année de MSc Développement Web et Mobile à l'ESTIAM Tarbes.
+Je suis étudiant en deuxième année de MSc Développement Web et Mobile à l'ESTIAM de Tarbes.
 
-Actuellement en alternance dans le domaine informatique, je développe progressivement mes compétences à travers des projets professionnels, scolaires et personnels.
+Actuellement en alternance dans le domaine informatique, je consolide mes compétences en développement à travers des projets professionnels, académiques et personnels.
 
 J'aime apprendre de nouvelles technologies, expérimenter et concevoir des applications répondant à des besoins concrets.
 
@@ -49,11 +48,11 @@ J'aime apprendre de nouvelles technologies, expérimenter et concevoir des appli
 
 ## 🇬🇧 About me
 
-I'm a second-year MSc student in Web and Mobile Development at ESTIAM.
+I'm a second-year MSc student in Web and Mobile Development at ESTIAM in Tarbes, France.
 
 Currently working as an IT apprentice, I'm continuously improving my development skills through professional, academic and personal projects.
 
-I enjoy learning new technologies, experimenting with code and building useful applications.
+I enjoy learning new technologies, experimenting with code and building applications that solve real-world problems.
 
 🎯 **My goals:**
 - Improve my software development skills.
@@ -65,80 +64,102 @@ I enjoy learning new technologies, experimenting with code and building useful a
 
 ## 🛠️ Technologies & Tools
 
-### Programming languages
+### 💻 Programming Languages
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
 </p>
 
-### Currently learning
+### ⚙️ Frameworks & Development
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white">
+  <img src="https://img.shields.io/badge/Twig-B4CA65?style=for-the-badge&logo=twig&logoColor=black">
+  <img src="https://img.shields.io/badge/Doctrine-FC6A31?style=for-the-badge">
+</p>
+
+### 📱 Currently Learning
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
 </p>
 
-### Tools & Methods
+### 🔧 Tools & Technologies
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge&logo=jira&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+</p>
+
+### 📚 Concepts & Methodologies
+
+<p>
+  <img src="https://img.shields.io/badge/POO-Object--Oriented_Programming-6A5ACD?style=for-the-badge">
+  <img src="https://img.shields.io/badge/MVC-Architecture-7952B3?style=for-the-badge">
+  <img src="https://img.shields.io/badge/API-REST-009688?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Scrum-Agile-6DB33F?style=for-the-badge">
 </p>
 
 ---
 
 ## 🚀 My Projects | Mes projets
 
-Voici quelques projets représentatifs de mon parcours.
+Voici quelques projets représentatifs de mon parcours en développement informatique.
 
 ### 🌐 Personal Portfolio
 
 **Site personnel – Portfolio**
 
-Présentation de mon parcours, de mes compétences et de mes réalisations en développement informatique.
+Site web présentant mon parcours, mes compétences, mes réalisations et mes expériences dans le domaine informatique.
 
 🔗 [Visit my portfolio](https://clementgraciapro.wixsite.com/portfolio)
 
-### 📚 REST API – Library Management
+### 📚 Library Management API
 
 **API REST – Gestion d'une bibliothèque fictive**
 
-Projet personnel visant à concevoir une API permettant de gérer une bibliothèque à travers des opérations CRUD.
+Projet personnel visant à concevoir une application de gestion de bibliothèque avec une architecture MVC.
 
-- Création et gestion des ressources.
-- Organisation des routes API.
-- Manipulation des données.
-- Découverte de l'architecture REST.
+**Fonctionnalités :**
+- Gestion des ressources de la bibliothèque.
+- Création, consultation, modification et suppression de données (CRUD).
+- Organisation de l'application selon le modèle MVC.
+- Gestion et manipulation des données en base de données.
 
-**Technologies :** Node.js, SQL (à adapter selon l'implémentation réelle).
+**Technologies :**
+- PHP / Symfony
+- Twig
+- MySQL
+- Doctrine
+- Architecture MVC
 
-🔗 [View repository](https://github.com/Clement46100)
-
-### 📱 Android Development
-
-**Développement Android**
-
-Expérimentations et projets autour du développement mobile avec Kotlin et Jetpack Compose.
-
-**Technologies :** Kotlin, Android, Jetpack Compose.
 
 ### 🎓 Academic Projects
 
 **Projets scolaires**
 
-Projets réalisés dans le cadre de ma formation en développement Web et Mobile.
+Projets réalisés dans le cadre de ma formation en développement Web et Mobile à l'ESTIAM.
 
-Cette section évoluera avec mes nouvelles réalisations.
+Ces projets me permettent de mettre en pratique mes connaissances, de découvrir de nouvelles technologies et de travailler sur différentes problématiques de développement.
+
+🔗 [View my GitHub repositories](https://github.com/Clement46100?tab=repositories)
 
 ### 💼 Professional Projects
 
 **Projets professionnels**
 
-Projets réalisés dans un contexte professionnel, présentés uniquement lorsque leur publication et leurs informations sont autorisées.
+Participation à différents projets informatiques dans le cadre de mon alternance.
+
+Ces expériences me permettent de développer mes compétences en gestion de projet, en développement d'applications et en accompagnement des utilisateurs.
+
+Les informations et le code des projets internes ne sont présentés que lorsqu'ils peuvent être publiés et partagés.
 
 ---
 
@@ -155,15 +176,10 @@ Projets réalisés dans un contexte professionnel, présentés uniquement lorsqu
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cl%C3%A9ment-gracia-a743132b1/">
-    LinkedIn
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-  &nbsp; • &nbsp;
   <a href="https://clementgraciapro.wixsite.com/portfolio">
-    Portfolio
-  </a>
-  &nbsp; • &nbsp;
-  <a href="https://github.com/Clement46100">
-    GitHub
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white">
   </a>
 </p>
 
